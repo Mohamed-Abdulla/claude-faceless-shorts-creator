@@ -13,7 +13,63 @@ export function generatePublishingKit(project: ShortProject): PublishingData {
   const name = project.name.toLowerCase();
   const script = project.script || '';
 
-  // 1. Animals / Pets (short-15-animals)
+  // 1. Linear Equations / Educational Math (short-17-linear-equations)
+  if (name.includes('linear') || name.includes('equation')) {
+    return {
+      titles: [
+        { label: '🔥 High Curiosity Hook', text: 'Can You Find the Missing Number? (Linear Equations Made Easy!) 🍫📐' },
+        { label: '⚡ Punchy & Beginner-Friendly', text: 'Learn Linear Equations in 60 Seconds Using Chocolates! 🍫✨' },
+        { label: '🔍 Search / SEO Friendly', text: 'Understanding Linear Equations for Beginners | Simple Math Story' },
+      ],
+      youtubeDescription: `Have you ever wondered how to find a missing number in mathematics? 📐✨
+In this beginner-friendly 60-second math story, we use chocolates to understand what a linear equation really is!
+
+3 chocolates + ? = 7 chocolates
+Let's call the mystery number X:
+x + 3 = 7
+Subtract 3 from both sides:
+x = 7 - 3
+x = 4!
+
+Now your turn: If x + 2 = 8, what is x? Comment your answer below! 👇
+
+#Shorts #MathShorts #LinearEquations #LearnMath #AlgebraForBeginners`,
+      youtubeTags: ['#Shorts', '#MathShorts', '#LinearEquations', '#LearnMath', '#AlgebraForBeginners'],
+      instagramCaption: `Algebra doesn't have to be scary! 🍫📐
+Let's learn Linear Equations in 60 seconds with a simple chocolate story:
+
+You have 3 chocolates. Your mother gives you some more. Now you have 7 in total!
+Let the mystery number be X:
+x + 3 = 7
+x = 7 - 3
+x = 4! ✨
+
+Your turn! If x + 2 = 8, what is x? Drop your answer in the comments! 👇
+.
+.
+#math #linearEquations #algebra #learnmath #mathmadeeasy #studygram #studentlife #reels #educationalreels #mathtricks`,
+      instagramTags: ['#math', '#linearequations', '#algebra', '#learnmath', '#mathmadeeasy'],
+      allHashtags: [
+        '#Shorts',
+        '#LinearEquations',
+        '#AlgebraForBeginners',
+        '#LearnMath',
+        '#MathMadeEasy',
+        '#MathStory',
+        '#MathTricks',
+        '#EducationalReels',
+        '#StudyTips',
+        '#SchoolMath',
+        '#MathTeacher',
+        '#STEM',
+        '#BeginnerAlgebra',
+        '#Reels',
+        '#YouTubeShorts',
+      ],
+    };
+  }
+
+  // 2. Animals / Pets (short-15-animals)
   if (name.includes('animal') || name.includes('dog') || name.includes('cat')) {
     return {
       titles: [
