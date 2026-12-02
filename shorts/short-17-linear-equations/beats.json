@@ -1,0 +1,665 @@
+{
+  "id": "short-17-linear-equations",
+  "title": "Understanding Linear Equations (Chocolate Story)",
+  "composition": "Short17LinearEquations",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 60
+  },
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "Have you ever wondered how to find a missing number in mathematics? Let me show you a fun trick!",
+      "start": 0.4,
+      "end": 6.18,
+      "words": [
+        {
+          "w": "Have",
+          "start": 0.477,
+          "end": 0.659
+        },
+        {
+          "w": "you",
+          "start": 0.669,
+          "end": 0.795
+        },
+        {
+          "w": "ever",
+          "start": 0.804,
+          "end": 1.092
+        },
+        {
+          "w": "wondered",
+          "start": 1.102,
+          "end": 1.409
+        },
+        {
+          "w": "how",
+          "start": 1.419,
+          "end": 1.612
+        },
+        {
+          "w": "to",
+          "start": 1.621,
+          "end": 1.698
+        },
+        {
+          "w": "find",
+          "start": 1.708,
+          "end": 1.996
+        },
+        {
+          "w": "a",
+          "start": 2.005,
+          "end": 2.044
+        },
+        {
+          "w": "missing",
+          "start": 2.054,
+          "end": 2.362
+        },
+        {
+          "w": "number",
+          "start": 2.371,
+          "end": 2.669
+        },
+        {
+          "w": "in",
+          "start": 2.678,
+          "end": 2.785
+        },
+        {
+          "w": "mathematics",
+          "start": 2.794,
+          "end": 3.495
+        },
+        {
+          "w": "Let",
+          "start": 4.218,
+          "end": 4.429
+        },
+        {
+          "w": "me",
+          "start": 4.438,
+          "end": 4.535
+        },
+        {
+          "w": "show",
+          "start": 4.545,
+          "end": 4.737
+        },
+        {
+          "w": "you",
+          "start": 4.746,
+          "end": 4.842
+        },
+        {
+          "w": "a",
+          "start": 4.852,
+          "end": 4.909
+        },
+        {
+          "w": "fun",
+          "start": 4.919,
+          "end": 5.188
+        },
+        {
+          "w": "trick",
+          "start": 5.198,
+          "end": 5.505
+        }
+      ]
+    },
+    {
+      "beat": "story_intro",
+      "text": "Imagine you have 3 chocolates. Your mother gives you some more. Now you have 7 chocolates in total!",
+      "start": 6.2,
+      "end": 14.75,
+      "words": [
+        {
+          "w": "Imagine",
+          "start": 6.3,
+          "end": 6.787
+        },
+        {
+          "w": "you",
+          "start": 6.8,
+          "end": 6.938
+        },
+        {
+          "w": "have",
+          "start": 6.95,
+          "end": 7.162
+        },
+        {
+          "w": "3",
+          "start": 7.175,
+          "end": 7.487
+        },
+        {
+          "w": "chocolates",
+          "start": 7.5,
+          "end": 8.188
+        },
+        {
+          "w": "Your",
+          "start": 9.125,
+          "end": 9.3
+        },
+        {
+          "w": "mother",
+          "start": 9.312,
+          "end": 9.662
+        },
+        {
+          "w": "gives",
+          "start": 9.675,
+          "end": 9.962
+        },
+        {
+          "w": "you",
+          "start": 9.975,
+          "end": 10.088
+        },
+        {
+          "w": "some",
+          "start": 10.1,
+          "end": 10.325
+        },
+        {
+          "w": "more",
+          "start": 10.338,
+          "end": 10.676
+        },
+        {
+          "w": "Now",
+          "start": 11.65,
+          "end": 11.85
+        },
+        {
+          "w": "you",
+          "start": 11.862,
+          "end": 12.012
+        },
+        {
+          "w": "have",
+          "start": 12.025,
+          "end": 12.2
+        },
+        {
+          "w": "7",
+          "start": 12.213,
+          "end": 12.613
+        },
+        {
+          "w": "chocolates",
+          "start": 12.625,
+          "end": 13.137
+        },
+        {
+          "w": "in",
+          "start": 13.15,
+          "end": 13.275
+        },
+        {
+          "w": "total",
+          "start": 13.288,
+          "end": 13.838
+        }
+      ]
+    },
+    {
+      "beat": "introduce_x",
+      "text": "But wait! How many chocolates did your mother give you? We don't know yet. Let's call this mystery number X!",
+      "start": 17.2,
+      "end": 27.13,
+      "words": [
+        {
+          "w": "But",
+          "start": 17.298,
+          "end": 17.557
+        },
+        {
+          "w": "wait",
+          "start": 17.569,
+          "end": 18.123
+        },
+        {
+          "w": "How",
+          "start": 19.022,
+          "end": 19.243
+        },
+        {
+          "w": "many",
+          "start": 19.255,
+          "end": 19.514
+        },
+        {
+          "w": "chocolates",
+          "start": 19.526,
+          "end": 20.006
+        },
+        {
+          "w": "did",
+          "start": 20.018,
+          "end": 20.179
+        },
+        {
+          "w": "your",
+          "start": 20.192,
+          "end": 20.328
+        },
+        {
+          "w": "mother",
+          "start": 20.339,
+          "end": 20.586
+        },
+        {
+          "w": "give",
+          "start": 20.597,
+          "end": 20.819
+        },
+        {
+          "w": "you",
+          "start": 20.832,
+          "end": 21.078
+        },
+        {
+          "w": "We",
+          "start": 21.951,
+          "end": 22.124
+        },
+        {
+          "w": "don't",
+          "start": 22.137,
+          "end": 22.58
+        },
+        {
+          "w": "know",
+          "start": 22.592,
+          "end": 22.8
+        },
+        {
+          "w": "yet",
+          "start": 22.813,
+          "end": 23.219
+        },
+        {
+          "w": "Let's",
+          "start": 24.13,
+          "end": 24.437
+        },
+        {
+          "w": "call",
+          "start": 24.45,
+          "end": 24.709
+        },
+        {
+          "w": "this",
+          "start": 24.722,
+          "end": 24.93
+        },
+        {
+          "w": "mystery",
+          "start": 24.942,
+          "end": 25.324
+        },
+        {
+          "w": "number",
+          "start": 25.336,
+          "end": 25.767
+        },
+        {
+          "w": "X",
+          "start": 25.78,
+          "end": 26.236
+        }
+      ]
+    },
+    {
+      "beat": "solve_equation",
+      "text": "To find X, subtract 3 from both sides. Seven minus three equals four. So, X equals four!",
+      "start": 27.2,
+      "end": 37.5,
+      "words": [
+        {
+          "w": "To",
+          "start": 27.3,
+          "end": 27.475
+        },
+        {
+          "w": "find",
+          "start": 27.487,
+          "end": 27.912
+        },
+        {
+          "w": "X",
+          "start": 27.925,
+          "end": 28.363
+        },
+        {
+          "w": "subtract",
+          "start": 28.613,
+          "end": 29.201
+        },
+        {
+          "w": "3",
+          "start": 29.213,
+          "end": 29.45
+        },
+        {
+          "w": "from",
+          "start": 29.463,
+          "end": 29.726
+        },
+        {
+          "w": "both",
+          "start": 29.738,
+          "end": 30.038
+        },
+        {
+          "w": "sides",
+          "start": 30.05,
+          "end": 30.612
+        },
+        {
+          "w": "Seven",
+          "start": 31.55,
+          "end": 31.962
+        },
+        {
+          "w": "minus",
+          "start": 31.975,
+          "end": 32.4
+        },
+        {
+          "w": "three",
+          "start": 32.413,
+          "end": 32.825
+        },
+        {
+          "w": "equals",
+          "start": 32.838,
+          "end": 33.35
+        },
+        {
+          "w": "four",
+          "start": 33.362,
+          "end": 33.712
+        },
+        {
+          "w": "So",
+          "start": 34.65,
+          "end": 35.075
+        },
+        {
+          "w": "X",
+          "start": 35.237,
+          "end": 35.625
+        },
+        {
+          "w": "equals",
+          "start": 35.638,
+          "end": 36.163
+        },
+        {
+          "w": "four",
+          "start": 36.175,
+          "end": 36.55
+        }
+      ]
+    },
+    {
+      "beat": "reinforce",
+      "text": "That's right! Your mother gave you 4 chocolates. And that's what a linear equation does. It helps us find an unknown number!",
+      "start": 40.5,
+      "end": 50.93,
+      "words": [
+        {
+          "w": "That's",
+          "start": 40.593,
+          "end": 40.943
+        },
+        {
+          "w": "right",
+          "start": 40.954,
+          "end": 41.478
+        },
+        {
+          "w": "Your",
+          "start": 42.329,
+          "end": 42.492
+        },
+        {
+          "w": "mother",
+          "start": 42.505,
+          "end": 42.808
+        },
+        {
+          "w": "gave",
+          "start": 42.819,
+          "end": 43.075
+        },
+        {
+          "w": "you",
+          "start": 43.087,
+          "end": 43.193
+        },
+        {
+          "w": "4",
+          "start": 43.204,
+          "end": 43.484
+        },
+        {
+          "w": "chocolates",
+          "start": 43.495,
+          "end": 44.089
+        },
+        {
+          "w": "And",
+          "start": 44.941,
+          "end": 45.104
+        },
+        {
+          "w": "that's",
+          "start": 45.115,
+          "end": 45.406
+        },
+        {
+          "w": "what",
+          "start": 45.418,
+          "end": 45.594
+        },
+        {
+          "w": "a",
+          "start": 45.605,
+          "end": 45.639
+        },
+        {
+          "w": "linear",
+          "start": 45.651,
+          "end": 46.105
+        },
+        {
+          "w": "equation",
+          "start": 46.118,
+          "end": 46.618
+        },
+        {
+          "w": "does",
+          "start": 46.63,
+          "end": 47.039
+        },
+        {
+          "w": "It",
+          "start": 47.924,
+          "end": 48.076
+        },
+        {
+          "w": "helps",
+          "start": 48.087,
+          "end": 48.413
+        },
+        {
+          "w": "us",
+          "start": 48.425,
+          "end": 48.565
+        },
+        {
+          "w": "find",
+          "start": 48.576,
+          "end": 48.938
+        },
+        {
+          "w": "an",
+          "start": 48.949,
+          "end": 49.194
+        },
+        {
+          "w": "unknown",
+          "start": 49.206,
+          "end": 49.591
+        },
+        {
+          "w": "number",
+          "start": 49.602,
+          "end": 50.079
+        }
+      ]
+    },
+    {
+      "beat": "engagement",
+      "text": "Now your turn! If X plus 2 equals 8, what is X? Comment your answer below. See you in the next lesson!",
+      "start": 51.0,
+      "end": 59.64,
+      "words": [
+        {
+          "w": "Now",
+          "start": 51.083,
+          "end": 51.341
+        },
+        {
+          "w": "your",
+          "start": 51.351,
+          "end": 51.527
+        },
+        {
+          "w": "turn",
+          "start": 51.537,
+          "end": 51.94
+        },
+        {
+          "w": "If",
+          "start": 52.664,
+          "end": 52.819
+        },
+        {
+          "w": "X",
+          "start": 52.829,
+          "end": 53.035
+        },
+        {
+          "w": "plus",
+          "start": 53.046,
+          "end": 53.315
+        },
+        {
+          "w": "2",
+          "start": 53.325,
+          "end": 53.5
+        },
+        {
+          "w": "equals",
+          "start": 53.511,
+          "end": 53.925
+        },
+        {
+          "w": "8",
+          "start": 53.935,
+          "end": 54.214
+        },
+        {
+          "w": "what",
+          "start": 54.358,
+          "end": 54.533
+        },
+        {
+          "w": "is",
+          "start": 54.544,
+          "end": 54.658
+        },
+        {
+          "w": "X",
+          "start": 54.669,
+          "end": 55.009
+        },
+        {
+          "w": "Comment",
+          "start": 55.712,
+          "end": 56.063
+        },
+        {
+          "w": "your",
+          "start": 56.074,
+          "end": 56.26
+        },
+        {
+          "w": "answer",
+          "start": 56.27,
+          "end": 56.549
+        },
+        {
+          "w": "below",
+          "start": 56.559,
+          "end": 56.89
+        },
+        {
+          "w": "See",
+          "start": 57.644,
+          "end": 57.923
+        },
+        {
+          "w": "you",
+          "start": 57.933,
+          "end": 58.026
+        },
+        {
+          "w": "in",
+          "start": 58.036,
+          "end": 58.119
+        },
+        {
+          "w": "the",
+          "start": 58.13,
+          "end": 58.192
+        },
+        {
+          "w": "next",
+          "start": 58.203,
+          "end": 58.523
+        },
+        {
+          "w": "lesson",
+          "start": 58.533,
+          "end": 58.936
+        }
+      ]
+    }
+  ],
+  "visuals": {
+    "palette": {
+      "bg": "#090C10",
+      "board": "#0B2920",
+      "boardBorder": "#10B981",
+      "gold": "#F59E0B",
+      "cream": "#FEFCE8",
+      "hijab": "#F472B6",
+      "hijabShadow": "#DB2777",
+      "emerald": "#10B981",
+      "muted": "#94A3B8"
+    }
+  },
+  "voiceStatus": "elevenlabs:en-IN-NeerjaExpressiveNeural"
+}

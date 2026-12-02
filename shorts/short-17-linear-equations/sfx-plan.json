@@ -1,0 +1,71 @@
+{
+  "short": "short-17-linear-equations",
+  "render": {
+    "preview": "shorts/short-17-linear-equations/output/short-17-voiced.mp4",
+    "out": "shorts/short-17-linear-equations/output/short-17-linear-equations-final.mp4",
+    "end_s": 60,
+    "duck": true
+  },
+  "events": [
+    {
+      "at_s": 0.3,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -3,
+      "cue": "Teacher waves and title enters"
+    },
+    {
+      "at_s": 6.2,
+      "sfx_id": "pop-reveal",
+      "gain_db": -3,
+      "cue": "Chocolate story board appears"
+    },
+    {
+      "at_s": 9.7,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -3,
+      "cue": "Mom's gift box arrives"
+    },
+    {
+      "at_s": 12.8,
+      "sfx_id": "chime-reward",
+      "gain_db": -4,
+      "cue": "Total 7 chocolates revealed"
+    },
+    {
+      "at_s": 17.2,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -3,
+      "cue": "Transition to mystery variable X"
+    },
+    {
+      "at_s": 22.2,
+      "sfx_id": "pop-reveal",
+      "gain_db": -2,
+      "cue": "Question mark morphs into X"
+    },
+    {
+      "at_s": 27.2,
+      "sfx_id": "ui-toggle-on",
+      "gain_db": -3,
+      "cue": "Step-by-step solution board"
+    },
+    {
+      "at_s": 34.2,
+      "sfx_id": "chime-reward",
+      "gain_db": -2,
+      "cue": "Final answer X = 4 highlighted"
+    },
+    {
+      "at_s": 40.5,
+      "sfx_id": "pop-reveal",
+      "gain_db": -3,
+      "cue": "Four gold chocolates pop into view"
+    },
+    {
+      "at_s": 51.0,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -3,
+      "cue": "Your turn challenge equation X + 2 = 8"
+    }
+  ]
+}
