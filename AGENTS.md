@@ -53,3 +53,7 @@ IDEAS.md          the TSX-shorts idea bank + niche ranking
 - **Costs (ai-shorts only):** state the derived generation cost BEFORE spending it, and never
   regenerate a locked character from text (see /make-ai-short's iron rules).
 - **QA is not optional:** render frames at phone scale and READ them before any full render.
+
+## Extended Video Skills
+
+Additional video-editing, reference-analysis, script-polishing, and animation skills (`rea-video`, `reelmimic`, `humanizer`, `lemo-opuscar`, `anidoodle`, `huashu-art-motion`, `vox-director`, `brag`, `manim-animations`, `remotion-create`, `remotion-best-practices`, `hyperframes`) are installed in `.agents/skills/`. See `VIDEO_SKILLS_GUIDE.md` for the full directory and optional dependencies.
